@@ -46,3 +46,6 @@ outputs/
 *.key
 *.pem
 *.token
+
+runtime/
+out/

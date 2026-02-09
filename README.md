@@ -29,3 +29,72 @@
 - File Search guide
 - Vector stores API reference
 - Retrieval guide
+
+
+📊 Data Governance & Repository Policy
+
+This repository enforces a strict separation between source code, design assets, and runtime data to ensure reproducibility, auditability, and long-term maintainability.
+
+1. Repository Layer Definitions
+Layer	Directory	Git Policy	Description
+Source Code	src/	✅ Commit	Core application logic
+Prompts	prompts/	✅ Commit	RAG / LLM prompt definitions
+Templates	templates/	✅ Commit	Report and output templates
+Documentation	docs/	✅ Commit	Design, flow, and references
+Runtime Data	runtime/	❌ Ignore	Generated or fetched data
+Cache / Output	runtime/cache/	❌ Ignore	Temporary artifacts
+2. Source of Truth Principle
+
+Only assets that cannot be regenerated programmatically are committed to this repository.
+
+The following items are explicitly excluded from version control:
+
+Raw market data fetched from external APIs
+
+Normalized or aggregated datasets
+
+Daily / time-stamped output files
+
+Cache, logs, and intermediate artifacts
+
+All such data must be reproducible via scripts under src/.
+
+3. Line Ending & Cross-Platform Policy
+
+This repository enforces LF (\n) line endings across all text files via .gitattributes to ensure consistency across:
+
+Windows
+
+Linux
+
+macOS
+
+CI / Docker environments
+
+4. Rationale
+
+This policy prevents:
+
+Repository bloat caused by large datasets
+
+Noisy diffs due to regenerated outputs
+
+Cross-platform execution issues
+
+Ambiguity between design assets and runtime artifacts
+
+5. Enforcement
+
+.gitignore excludes all runtime output directories
+
+.gitattributes normalizes line endings
+
+Contributors must not commit runtime-generated files
+
+| 項目                      | 狀態 |
+| -----------------         | -- |
+| 換行治理                  | ✅  |
+| Data / Source 隔離        | ✅  |
+| Repo 可長期維護           | ✅  |
+| CI / Docker Ready         | ✅  |
+| 新人可 Onboard            | ✅  |
