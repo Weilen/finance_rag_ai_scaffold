@@ -1,0 +1,48 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Logs / Temp
+# =========================
+*.log
+*.tmp
+
+# =========================
+# Runtime outputs (CRITICAL)
+# =========================
+out/
+data/
+cache/
+artifacts/
+outputs/
+
+# =========================
+# Large / generated files
+# =========================
+*.jsonl
+*.parquet
+*.csv
+
+# =========================
+# Secrets
+# =========================
+.env
+*.key
+*.pem
+*.token

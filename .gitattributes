@@ -1,0 +1,36 @@
+# =========================
+# Global text normalization
+# =========================
+* text=auto eol=lf
+
+# -------------------------
+# Source / Docs
+# -------------------------
+*.py    text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.json  text eol=lf
+*.jsonl text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.toml  text eol=lf
+*.ini   text eol=lf
+*.cfg   text eol=lf
+
+# -------------------------
+# Shell / CI
+# -------------------------
+*.sh    text eol=lf
+*.ps1   text eol=lf
+
+# -------------------------
+# Binary files (never touch)
+# -------------------------
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.zip   binary
+*.pdf   binary
+*.pkl   binary
+*.bin   binary
